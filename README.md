@@ -79,3 +79,9 @@ CLI binaries stay in [`Synthenova/conthunt-cli`](https://github.com/Synthenova/c
 ## License
 
 Plugin and skill files are MIT. The ContHunt service is proprietary.
+
+## Registry Listings
+
+- Official MCP Registry: `io.github.Nirmal2000/conthunt`
+- Glama: [https://glama.ai/mcp/connectors/io.github.Nirmal2000/conthunt](https://glama.ai/mcp/connectors/io.github.Nirmal2000/conthunt)
+- mcp.so: [https://mcp.so/servers/conthunt](https://mcp.so/servers/conthunt)
